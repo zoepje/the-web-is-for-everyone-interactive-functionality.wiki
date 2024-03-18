@@ -1,0 +1,12 @@
+# 🏠 [Home](https://github.com/zoepje//wiki)
+* 📌 [Inhoudsopgave](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki#inhoudsopgave)
+* ✔️ [Definitions of Done](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki#definitions-of-done)
+
+# ➰ Iteratie 1
+*  🤔 [Analyseren](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki/1.-Analyseren#-iteratie-1)
+* ✍ [Ontwerpen](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki/2.-Ontwerpen#-iteratie-1)
+*  🛠️ [Bouwen](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki/3.-Bouwen#-iteratie-1)
+*  ⚙️ [Integreren](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki/4.-Integreren#-iteratie)
+* 📊 [Testen](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki/5.-Testen#-iteratie)
+
+# ⏪ [Reflectie](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki/Reflectie)
