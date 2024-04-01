@@ -9,7 +9,7 @@
 *  ⚙️ [Integreren](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki/4.-Integreren#-iteratie)
 * 📊 [Testen](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki/5.-Testen#-iteratie)
 
-# ➰ Iteratie 2
-*  🛠️ [Bouwen](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki/3.-Bouwen#-iteratie-2)
+<!----- # ➰ Iteratie 2
+*  🛠️ [Bouwen](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki/3.-Bouwen#-iteratie-2) ---->
 
 # ⏪ [Reflectie](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki/Reflectie)
