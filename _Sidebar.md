@@ -1,4 +1,4 @@
-# 🏠 [Home](https://github.com/zoepje//wiki)
+# 🏠 [Home](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki)
 * 📌 [Inhoudsopgave](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki#inhoudsopgave)
 * ✔️ [Definitions of Done](https://github.com/zoepje/the-web-is-for-everyone-interactive-functionality/wiki#definitions-of-done)
 
